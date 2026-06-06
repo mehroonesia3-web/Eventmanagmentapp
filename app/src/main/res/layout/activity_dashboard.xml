@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Welcome To Event Management"
+      android:textSize="28sp"
+      android:textStyle="italic"
+      android:gravity="center"
+      android:layout_marginBottom="10dp"/>
+
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="This is an Event Management App designed to help users manage, book, and participate in events easily."
+      android:textSize="16sp"
+      android:gravity="center"
+      android:textColor="@color/white"
+      android:textStyle="bold"
+      android:layout_marginBottom="30dp"/>
+
+  <Button
+      android:id="@+id/bookBTN"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Book Event"/>
+
+  <Button
+      android:id="@+id/viewBTN"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="View Event"
+      android:layout_marginTop="10dp"/>
+
+  <Button
+      android:id="@+id/participateBTN"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Participate Event"
+      android:layout_marginTop="10dp"/>
+
+  <Button
+      android:id="@+id/locationBTN"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Location For Event"
+      android:layout_marginTop="10dp"/>
+
+</LinearLayout>

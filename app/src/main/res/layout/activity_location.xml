@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Event Locations"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Islamabad -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Islamabad"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Beautiful capital city for official and business events."
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/islamabadBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmed Location"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Lahore -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lahore"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Best location for cultural and wedding events."
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/lahoreBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmed Location"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Multan -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Multan"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Popular city for family and social gatherings."
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/multanBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmed Location"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Karachi -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Karachi"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perfect city for concerts and large public events."
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/karachiBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmed Location"/>
+
+    </LinearLayout>
+
+</ScrollView>
